@@ -143,3 +143,9 @@
 | Time | Action | File(s) | Outcome | ~Tokens |
 |------|--------|---------|---------|--------|
 | 12:05 | google-reviews route: console.log summary on successful sync (visible in Vercel cron logs) | app/src/app/api/google-reviews/route.ts | done | ~2k |
+
+## Session: 2026-12-03 10:16
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 10:17 | canonical + og:url on every page via pageMetadata({ path }) | app/src/sanity/metadata.ts, app/src/app/**/page.tsx | verified in dev HTML | ~6k |

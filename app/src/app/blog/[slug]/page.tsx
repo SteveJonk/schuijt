@@ -29,7 +29,7 @@ const getPost = async (params: PageProps['params']) =>
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const post = await getPost(params);
-  return post ? pageMetadata(post.seo ?? { description: post.excerpt }, post.title) : {};
+  return post ? pageMetadata(post.seo ?? { description: post.excerpt }, post.title, { path: `/blog/${(await params).slug}/` }) : {};
 }
 
 const dateFormat = new Intl.DateTimeFormat('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' });

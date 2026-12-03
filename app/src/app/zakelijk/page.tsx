@@ -22,7 +22,7 @@ const TRUST_ICONS = { pin: IconPin, check: IconCheckCircle, clock: IconClock };
 
 export async function generateMetadata(): Promise<Metadata> {
   const page = await sanityFetch(ZAKELIJK_PAGE_QUERY);
-  return pageMetadata(page?.seo, page?.title);
+  return pageMetadata(page?.seo, page?.title, { path: '/zakelijk/' });
 }
 
 export default async function ZakelijkPage() {
