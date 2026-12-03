@@ -13,7 +13,7 @@ import { PROJECTS_PAGE_QUERY } from '@/sanity/queries';
 
 export async function generateMetadata(): Promise<Metadata> {
   const { page } = await sanityFetch(PROJECTS_PAGE_QUERY);
-  return pageMetadata(page?.seo, page?.title);
+  return pageMetadata(page?.seo, page?.title, { path: '/projecten/' });
 }
 
 export default async function ProjectenPage() {

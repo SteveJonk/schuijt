@@ -29,7 +29,7 @@ const getPage = async (params: PageProps['params']) =>
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const page = await getPage(params);
   if (!page) return {};
-  return pageMetadata(page.seo, page.title);
+  return pageMetadata(page.seo, page.title, { path: `/${(await params).slug}/` });
 }
 
 export default async function RootSlugPage({ params }: PageProps) {

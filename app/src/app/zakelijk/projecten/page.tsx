@@ -12,7 +12,7 @@ import { ZAKELIJK_PROJECTS_PAGE_QUERY } from '@/sanity/queries';
 
 export async function generateMetadata(): Promise<Metadata> {
   const { page } = await sanityFetch(ZAKELIJK_PROJECTS_PAGE_QUERY);
-  return pageMetadata(page?.seo, page?.title);
+  return pageMetadata(page?.seo, page?.title, { path: '/zakelijk/projecten/' });
 }
 
 export default async function ZakelijkProjectenPage() {

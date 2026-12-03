@@ -15,7 +15,7 @@ import { REVIEWS_PAGE_QUERY } from '@/sanity/queries';
 
 export async function generateMetadata(): Promise<Metadata> {
   const { page } = await sanityFetch(REVIEWS_PAGE_QUERY);
-  return pageMetadata(page?.seo, page?.title);
+  return pageMetadata(page?.seo, page?.title, { path: '/reviews/' });
 }
 
 function GoogleLogo() {

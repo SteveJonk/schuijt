@@ -17,7 +17,7 @@ const ICONS = { phone: IconPhone, mail: IconMail, pin: IconPin };
 
 export async function generateMetadata(): Promise<Metadata> {
   const page = await sanityFetch(CONTACT_PAGE_QUERY);
-  return pageMetadata(page?.seo, page?.title);
+  return pageMetadata(page?.seo, page?.title, { path: '/contact/' });
 }
 
 export default async function ContactPage() {

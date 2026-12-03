@@ -18,7 +18,7 @@ const getPage = async (params: PageProps['params']) =>
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const page = await getPage(params);
-  return page ? pageMetadata(page.seo, page.title) : {};
+  return page ? pageMetadata(page.seo, page.title, { path: `/zakelijk/${(await params).slug}/` }) : {};
 }
 
 export default async function ZakelijkAudiencePage({ params }: PageProps) {

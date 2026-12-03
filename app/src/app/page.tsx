@@ -18,7 +18,7 @@ import { HOME_QUERY } from '@/sanity/queries';
 
 export async function generateMetadata(): Promise<Metadata> {
   const home = await sanityFetch(HOME_QUERY);
-  return pageMetadata(home?.seo, undefined, { absolute: true });
+  return pageMetadata(home?.seo, undefined, { path: '/', absolute: true });
 }
 
 export default async function HomePage() {
